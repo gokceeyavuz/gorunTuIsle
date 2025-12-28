@@ -1,0 +1,63 @@
+{
+    "yolo": {
+        "model_path": "models/best.pt",
+        "confidence_threshold": 0.5,
+        "iou_threshold": 0.4,
+        "max_detections": 100,
+        "input_size": [640, 640],
+        "gpu_enabled": true
+    },
+    "camouflage": {
+        "detection_threshold": 0.4,
+        "texture_analysis": true,
+        "color_analysis": true,
+        "pattern_analysis": true,
+        "gabor_filters": true,
+        "fourier_analysis": true,
+        "machine_learning": true
+    },
+    "tracking": {
+        "max_disappeared": 30,
+        "max_distance": 100,
+        "min_hits": 3,
+        "tracking_algorithm": "kalman",
+        "prediction_frames": 5
+    },
+    "ui": {
+        "hud_enabled": true,
+        "radar_enabled": true,
+        "threat_warnings": true,
+        "mission_clock": true,
+        "target_trajectories": true,
+        "performance_metrics": true,
+        "color_scheme": "military_green"
+    },
+    "performance": {
+        "target_fps": 30,
+        "processing_threads": 2,
+        "gpu_enabled": true,
+        "memory_optimization": true,
+        "batch_processing": false
+    },
+    "logging": {
+        "level": "INFO",
+        "file_enabled": true,
+        "console_enabled": true,
+        "max_file_size": "10MB",
+        "backup_count": 5
+    },
+    "mission": {
+        "auto_engage": false,
+        "engagement_range": 1000,
+        "threat_assessment": true,
+        "target_prioritization": true,
+        "mission_recording": true
+    },
+    "alerts": {
+        "high_threat_sound": true,
+        "target_acquired_sound": true,
+        "system_status_alerts": true,
+        "email_notifications": false,
+        "webhook_url": ""
+    }
+}
